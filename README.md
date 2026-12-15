@@ -1,13 +1,16 @@
 # Whisper4Delphi v1.0
 
-Fast, 100% offline, GPU-accelerated Real-time Speech-to-Text (STT) wrapper and VCL microphone demo using  **whisper.dll** in Delphi (Delphi 11 / 12 / 13, Win64).
+Fast, 100% offline, GPU-accelerated Real-time Speech-to-Text (STT) wrapper and VCL microphone demo using  **whisper.dll** in Delphi (Delphi 11 / 12 / 13, Win64).   
             
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/Whisper4Delphi)    
       
 <img height="300" alt="Unbenannt" src="https://github.com/user-attachments/assets/7e7bd972-1da7-4219-8db0-53745541e97a" />
     
 Built around a single drop-in unit (`Yutani.Audio.Whisper.pas`) with zero external Delphi dependencies, a lock-free SPSC ring buffer, energy-based VAD endpointing, and full support for `whisper.cpp` GGML models (including automatic CPU SIMD backend selection and mixed-language / code-switching recognition).
-
+    
+Looking for offline neural Text-to-Speech to pair with Whisper? Check out Delphi-Piper-TTS for a complete offline voice assistant pipeline!    
+**[PiperTTS4Delphi Wrapper](https://github.com/LaMitaOne/PiperTTS4Delphi)**     
+  
 ---
 
 ## ✨ Core Features (`Yutani.Audio.Whisper.pas`)
