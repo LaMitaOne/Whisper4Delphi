@@ -6,8 +6,10 @@ Fast, 100% offline, GPU-accelerated Real-time Speech-to-Text (STT) wrapper and V
       
 <img height="300" alt="Unbenannt" src="https://github.com/user-attachments/assets/7e7bd972-1da7-4219-8db0-53745541e97a" />
     
-Built around a single drop-in unit (`Yutani.Audio.Whisper.pas`) with zero external Delphi dependencies, a lock-free SPSC ring buffer, energy-based VAD endpointing, and full support for `whisper.cpp` GGML models (including automatic CPU SIMD backend selection and mixed-language / code-switching recognition).
-    
+Built around a single drop-in unit (`Yutani.Audio.Whisper.pas`) with zero external Delphi dependencies, a lock-free SPSC ring buffer, energy-based VAD endpointing, and full support for `whisper.cpp` GGML models (including automatic CPU SIMD backend selection and mixed-language / code-switching recognition).     
+   
+- **NVIDIA CUDA / GPU DLLs (optional):** Download `whisper-bin-win-cuda-12.4.0-x64.zip` (or `cuda-11.8.0`) from [Whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907) and extract its DLLs (`whisper.dll`, `ggml.dll`, `ggml-cuda.dll`, `ggml-cpu.dll`, plus `cublas64_*.dll` / `cudart64_*.dll`) into `.\whisper\` — `Yutani.Audio.Whisper.pas` enables GPU acceleration by default (`AUseGPU = True`) and loads the CUDA backend automatically.      
+     
 Looking for offline neural Text-to-Speech to pair with Whisper? Check out Delphi-Piper-TTS for a complete offline voice assistant pipeline!    
 **[PiperTTS4Delphi Wrapper](https://github.com/LaMitaOne/PiperTTS4Delphi)**     
   
